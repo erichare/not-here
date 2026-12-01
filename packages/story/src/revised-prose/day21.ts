@@ -1,0 +1,101 @@
+import type { RevisedProseOverrides } from './types.ts';
+
+export const PROSE: RevisedProseOverrides = {
+  'd21-morning': {
+    0: 'Two days before Friday, the town has stopped talking about it. Nobody has found another subject. Fog sits along the treeline.',
+    1: 'At the foot of the hill the 07:10 idles in front of the depot, exhaust white in the cold. First morning back since the notice went up. The door stands open.',
+    2: 'At the foot of the hill the 07:10 idles in front of the depot as it has every working morning, exhaust white. Tam checks his columns in the cold.',
+    3: 'The Kettle’s window is wrong: the pie case dark, the pies lined up on the counter, Barb crossing behind them with something heavy that steams cold instead of hot. The compressor has quit.',
+    4: 'Up the hill the house stands open-doored and empty for the morning — Dianne down at the General till noon, the airing let run on its own, the porch door off the latch so the draft can move through.',
+  },
+  'd21-depot': {
+    0: 'The two school kids are aboard already, along with the mail and the cold. Tam stands at the door with his fare book.',
+    1: 'He sees you coming and nods you up the step. That is the entire transaction. Whatever the ride costs today, he has decided you already paid it somewhere else.',
+    2: 'First run back. The two school kids board as though nothing happened, because for them nothing has. Tam takes each fare with level civility. The district got its apology, the town gets its bus, everyone gets good morning. His eyes travel the queue and arrive on the far side of you without stopping. One entry has a line through it.',
+  },
+  'd21-depot-2': {
+    0: 'Outbound he asks nothing. The winter road passes under the wheels. The school kids get off at the junction school and the mail gets on. Tam keeps his eyes on the road, and the quiet in the bus is the working kind.',
+    1: 'On the return leg, with the lake back in the window, he says the one thing he says. “Friday I’ve got a pickup. Vancouver coach connection.” Flat as a schedule, to the road. He does not explain it.',
+    2: 'At the depot he sets the brake and thumbs the door. “Thanks for riding,” he says to the bus generally. The courtesy includes you.',
+    3: 'The route runs as if it never stopped. That is the point. He calls the junction, waits out the mail, keeps the heater fair. The whole loop, he is exactly courteous to every passenger except you. At the depot, his good morning goes to the step you leave empty.',
+  },
+  'd21-kettle': {
+    0: 'The walk-in still makes cold; the pie case only spends it. The morning is a bucket line of two: block ice out of the deep shelf, across the kitchen, into the case’s well, and back for more as the first lot melts.',
+    2: 'By the third trip your hands ache with cold. By the tenth you have lost count and kept the rhythm. Barb works you like a hired man and keeps a quiet tally.',
+  },
+  'd21-kettle-2': {
+    0: 'Eggs and the toast’s dark end, eaten standing at the counter with the ice water still finding your wrists. She tops the coffee as part of the job, writes something short while you eat, and does not read it to you.',
+    1: 'The plate goes back under the pass untouched. Barb gives it one measuring look and says nothing. The refusal goes in the book with everything else.',
+    2: 'By late morning the case hums, cold enough for now on borrowed ice, and the pies are back in their rows. “It’ll hold to Friday,” Barb says, to the case, in the tone she uses on things that had better.',
+  },
+  'd21-guitar': {
+    0: 'The porch door is off the latch for the draft. Nobody is home. You come in without waking a floorboard and climb the stairs in an order your feet already know. The room at the top is ready for someone. For the length of this morning, the someone is you.',
+    1: 'The door she has locked against the whole town for a week of evenings stands open this morning, its key still in the lock. You could think about that for a long time. You go up instead.',
+    2: 'You lift the guitar down from its nail and sit at the foot of the bed. Its weight settles across your knee where a weight like it has settled a thousand times that were never yours.',
+    3: 'Your left hand walks up the neck and stops. The shape it makes on the cold strings is nothing you were ever taught. There is a next place for the fingers to go. You can feel it downhill of the last, like a step in the dark before your foot finds it. Your hand hangs above the strings, at the edge of the part that does not exist yet.',
+    4: 'You do not sound it. Not from fear. The phrase is unfinished, and the writing has, without asking, become partly yours.',
+  },
+  'd21-guitar-2': {
+    0: 'You stay until your hands are only hands again; the room does not hurry you. When the guitar goes back on its nail, the strings touch the wall without a note.',
+    1: 'You hang the guitar on its nail. Going down, you count the stairs without meaning to, and the count is right.',
+    2: 'Outside, the morning has gone on without you. You return the porch door to its exact unlatched angle. Nobody saw. The only witness the hour had is the one it was about.',
+  },
+  'd21-evening': {
+    0: 'The Kettle at the end of the afternoon is half committee again — the shelter light is fixed, the coach is met, whose truck stands decided — and half supper smell and steam on the glass. The town has made its plans and stopped speaking of them.',
+    1: 'Word comes in with the cold off the street: Sam’s duffel has arrived ahead of him, carried down and left at your door, wherever your door is these days. The knot in the strap is tied the way he ties things, permanently. He sent it to wherever you are, not the coach stop. Nobody prices it.',
+    2: '“Run went out empty this morning and came back with the mail,” Barb says, though the school kids ride every working day. “Tam’s got a pickup Friday. Coach connection, Vancouver side. Said it to the crib table like a road report.” She moves on to the shelter light.',
+    3: '“Run’s back as of this morning,” Barb says, in the voice she uses for weather that arrived as forecast. “Civil the whole loop, I hear. Sat the four minutes at the top of the hill before he pulled out, the way I heard it — though the four minutes were never his to sit.” She does not explain that.',
+    4: 'Twice, under the clatter, something goes by in road-tempo, landing a breath behind its own beat. Nobody looks up.',
+    5: 'Somebody asks after the dark pie case. “Quit in the night,” Barb says. “Hauled the ice across before the first pot. No time at all.” It took the morning. She does not mention that. “Nobody’s hands to spare this week anyway,” she says, and tops a cup that was full.',
+    7: 'You take your place at the edges now. They have left a chair for you there. The evening does not require you, but it notices you.',
+  },
+  'd21-confession': {
+    0: 'Supper at the house is pot roast and good gravy, with no words of consequence. Afterward she washes and you dry. She hangs the towel dead center on its rail, then sits at her own table like a visitor, folds her hands, and begins.',
+    1: 'She is at the door when you come up the walk, inside it, behind the glass. For a moment it is every evening of the last week. Then, while you watch, she turns the bolt. Openly, slowly, her eyes on yours through the pane. She has locked this door against the town, the week, and you. Tonight she unlocks it in front of you. Supper is on the table. Afterward she sits, folds her hands, and begins.',
+    2: 'At dusk she comes down to the ticket office in the good coat, the town coat, seven falls old and never once traded for a sensible one. It is still wrong for the wind. She sets a covered dish on the wharf boards between you and does not step back from it this time. She sits on the piling head opposite, in the spray-cold. The dish goes cold between you while she talks. Neither of you moves to save it.',
+    3: 'Your plate goes back to the kitchen as it came. She takes it without comment and stacks it with the emptied ones. Whatever she makes of the difference, she keeps to herself.',
+    4: '“I’m going to tell you a morning,” she says. “I’ve told it to the stove and the dark. It comes out clean now, so I know it’s ready. Nobody else gets it. You do.”',
+    8: 'Then, past the worst of it, she hums bars one and two, whole and unhurried. She hears herself and lets them stand. For the length of four bars nobody she is speaking of is dead.',
+    9: 'Then, past the worst of it, she goes to hum it. The middle of the tune is gone, and her voice steps around the gap without her feeling it. She does not notice. You do. What she gave you does not come back when she reaches for it, and she has stopped being able to tell that she is reaching.',
+  },
+  'd21-confession-2': {
+    0: 'The morning leaves her all at once: the cold stove, the match, the three ready words. She blinks, picks up the thread of the evening one sentence too late, and speaks of Friday’s logistics with a lightness she has not had in seven years. Her glance finds the tin on the shelf above the stove. Neither she nor the tin gives anything back. There is a mercy here. You did not ask her which mercy she wanted.',
+    1: 'The morning leaves her all at once: the cold stove, the match, the three ready words. She straightens on the piling head, lighter by a morning, and speaks of Friday as if it were simple. Up the hill, whatever the tin on the shelf above her stove has been keeping is ash again — anyone’s ash, any fire’s. It will still be that when she gets home, and she will not know to mind. There is a mercy here. You did not ask her which mercy she wanted.',
+    2: 'She takes the answer with both hands, like a dish at a funeral, without checking what’s under the cloth. “The room,” she says. “Yes.” For a moment she holds both truths — the stove lit, the bed made. She does not choose between them. It is the closest thing to absolution the evening has to offer.',
+    3: 'You give her nothing. She nods, unsurprised. “That’s all right,” she says. “I didn’t tell it to be answered. I told it to be heard, and you did that part properly.”',
+    4: 'At the door, coat on, she asks it plainly. “Friday. When the coach comes in, I’ll be standing at the shelter, and I am asking you to stand up there with me.” A room chose you once, an hour into an evening, and deferred the cost. The vote has a date now. Tonight is when this starts to cost.',
+    6: 'On the porch, in the cold, the orchard man is passing with his dog — the one who got to his feet at the hall, unhurried, hat already in his hand. He does not stop. He touches the hat once, to you and to her door in the same motion, and goes on down the hill.',
+    7: 'She has been gone up the hill ten minutes when Wade comes down the boards. “You’ll hear it from somebody,” he says to the piling, ashamed of the errand and doing it. “Friday. The shelter. The feeling is—” he makes himself say it “—the feeling is the day would go easier without you in it.” Nobody asked him to bring it. He brought it so it would arrive with an apology attached. The trap the town built at the potluck is out loud now, with your absence written in as the spring.',
+  },
+  'd21-evening-2': {
+    0: 'Supper noise thins. The shelter light is argued into working order, and fog closes the street a storefront at a time. Up the hill a kitchen window stays lit.',
+    1: 'Whatever was ready to be said tonight remains unsaid. There is still morning.',
+  },
+  'd21-vigil': {
+    0: 'At the hour, Moose gets up from the mat inside the glass, asks the door with his whole body, and takes his post: chin high, facing the pull-in, on duty. Tonight you go out with him. You sit together in the cold at the diner door, and he moves over exactly enough to make room.',
+    1: 'The last run comes down the hill on time, lights first, then the sound. First night it has come at all in five days, and the dog’s four minutes get paid again in full: door, air brakes, Tam on the step, the old ceremony of nothing happening. Moose sees it through to the end and only then remembers he is old.',
+  },
+  'd21-lamp': {
+    0: 'After close, the Kettle is one lamp and the tick of the case on ice. She locks the front, pulls the blind to its usual height, and comes back to the counter where you are still, somehow, allowed to be. The register comes out from under the counter, and she does not open it to today.',
+    1: 'After close she banks the grill, takes the register from under the counter, and says, “Walk’s cold.” On the hill she swings her coat off and drops it over your shoulders from behind — the coat, never the hand — then walks beside you in her cardigan, book under her arm, breath white, down to the ticket office. The first time she did this there was a register to deliver. The second time is a confession. She lights your lamp herself, lays the book on the counter, and does not open it to today.',
+    2: 'She opens it all the way back. Forty years of winters turn past under her thumb. She stops where the practice started and turns the book to face you.',
+    4: 'Every winter guest for forty years, page after page, and in the NAME column, in her hand, the same two words each time. All the way back to the first line of the practice, the only one with a name in it: Frank. Your line is the last one. Your line is still blank. She has been waiting to see what she would get to write.',
+  },
+  'd21-lamp-2': {
+    0: '“There,” she says. She uncaps the pen.',
+    1: '“Then somebody should know that besides you,” she says, without anger. She uncaps the pen.',
+    2: '“That’s the first of the six you’ve answered the same way twice,” she says, without complaint. She uncaps the pen.',
+    3: 'The silence sits between you on the counter. She regards it professionally. “All right,” she says. “That’s an answer. I’ve had it before.” She uncaps the pen.',
+    4: 'She writes it in the REMARKS of a line that is not yours — hers, tonight’s, wherever she files the things she keeps for someone. Then she inks it again, the second pass riding the first without a tremor. Whatever the night does to paper, this will still say what it says.',
+    5: 'While the ink dries she hums low under the lamp — not the tune, but the part beneath it, the held part a song stands on. She hears herself doing it and does not stop until it has somewhere to rest.',
+    7: 'The hill home is longer than the hill down was, and your legs feel every step of it.',
+    8: 'Somewhere between the lamp and your door, the word you answer to falls behind. It does not catch up.',
+  },
+  'd21-night': {
+    0: 'Passing the Kettle at close, you see her through the glass with the lamp and the book. The book stays under the counter.',
+    1: 'She double-inks something you cannot read from here and puts the light out.',
+    3: 'At 3:12 the silence makes its round. The town is a little emptier than it bargained for.',
+    4: 'You climb to bed on borrowed knees.',
+    6: 'The morning’s cold, the idling engine, the weight across your knee — one of them has already gone from you. You cannot check which; checking is the thing that’s gone.',
+  },
+};

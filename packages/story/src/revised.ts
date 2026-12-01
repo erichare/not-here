@@ -2,6 +2,7 @@
 import { type Choice, type Cond, type Effect, type Scene, type StoryContent, type WorldState } from '@not-here/engine';
 import { ALL_SCENES, buildContent } from './content.ts';
 import { acquiredFragments, presentationFor, revisedCue } from './presentation.ts';
+import { applyRevisedProse, REVISED_DIALOGUE_OVERRIDES } from './revised-prose/index.ts';
 
 export const REVISED_OPENING_SCENE = 'n1-beach';
 export const STORY_EDITION = 2;
@@ -276,13 +277,13 @@ const gates: Scene[] = [
   ]),
 ];
 
-export const REVISED_SCENES: readonly Scene[] = [...ALL_SCENES.map(revise), ...additions.map(s => ({ ...s, ...(s.cue === 'pub-warm' ? { cue: 'v2-kettle' } : {}), presentation: presentationFor(s) })), ...gates.map(s => ({ ...s, presentation: presentationFor(s) }))].map(s => ({ ...s,
+export const REVISED_SCENES: readonly Scene[] = [...ALL_SCENES.map(revise), ...additions.map(s => ({ ...s, ...(s.cue === 'pub-warm' ? { cue: 'v2-kettle' } : {}), presentation: presentationFor(s) })), ...gates.map(s => ({ ...s, presentation: presentationFor(s) }))].map(applyRevisedProse).map(s => ({ ...s,
   ...(revisedCue(s) ? { cue: revisedCue(s)! } : {}),
   ...(s.prose.kind === 'inline' ? { artifacts: s.prose.paragraphs.flatMap((p, i) => p.text.startsWith('@doc:\n') ? [{ id: `${s.id}:document:${i}`, title: s.id.includes('reveal') ? 'Wren’s letter' : s.id.includes('reply') ? 'A reply' : 'A kept page', text: p.text.slice(6), ...(p.when ? { when: p.when } : {}) }] : []) } : {}),
 }));
 
 export const buildRevisedContent = (): StoryContent => {
-  const original = buildContent();
+  const original = buildContent(REVISED_DIALOGUE_OVERRIDES);
   return { ...original, scenes: new Map(REVISED_SCENES.map(s => [s.id, s])),
     realizePresentation: (scene, state) => {
       if (!scene.presentation) return scene.presentation;

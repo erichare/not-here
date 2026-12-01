@@ -44,6 +44,17 @@ it('plays an honest zero-confession ending through the CLI', () => {
   const saved = JSON.parse(readFileSync(join(cwd, '.saves/story2/slot1.json'), 'utf8'));
   expect(Object.keys(saved.flags).filter(k => k.startsWith('conf:'))).toEqual([]);
 });
+it.each([
+  ['The Stranger', { 'r22-future': 'leave-town' }],
+  ['The Long Winter', { 'r22-future': 'one-winter' }],
+  ['The Sixth Bar', { 'r22-future': 'own-song', 'r23-compose': 'bar-rest' }],
+  ['Wren, Again', { 'r23-arrival': 'claim-place', 'r23-claim': 'sustain-lie' }],
+  ['the ledger closes here', { 'd19-morning': 'consider-ash', 'r-ash-warning': 'burn-witness' }],
+])('reaches %s through the CLI', (label, picks) => {
+  const cwd = temporary();
+  const out = run(cwd, replay(picks) + 'q\n');
+  expect(out).toContain(label);
+});
 it('rewinds Unwitnessed to its saved final warning', () => {
   const cwd = temporary();
   const input = replay({ 'd7-hornroom': 'stop', 'r20-warning': 'decline-help', 'd20-morning': 'prepare-future', 'r20-prepare': 'keep-away', 'r22-warning': 'walk-unseen' });

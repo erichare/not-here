@@ -119,6 +119,7 @@ const resolveDynamicLine = (
   token: string,
   state: WorldState,
   derived: DerivedResolvers,
+  dialogueOverrides: Readonly<Record<string, string>>,
 ): string => {
   const parts = token.slice(DYNAMIC_PREFIX.length).split(':');
   const speaker = parts[0];
@@ -129,7 +130,8 @@ const resolveDynamicLine = (
   if (!isCharacterId(speaker)) {
     throw new Error(`Dynamic line token "${token}" names unknown speaker "${speaker}"`);
   }
-  return selectLine(ALL_RULES, speaker, slot, state, derived).text;
+  const selected = selectLine(ALL_RULES, speaker, slot, state, derived);
+  return dialogueOverrides[selected.id] ?? selected.text;
 };
 
 const buildSceneMap = (scenes: readonly Scene[]): ReadonlyMap<SceneId, Scene> => {
@@ -145,6 +147,7 @@ const realizeInline = (
   scene: Scene,
   state: WorldState,
   derived: DerivedResolvers,
+  dialogueOverrides: Readonly<Record<string, string>>,
 ): readonly string[] => {
   if (scene.prose.kind !== 'inline') {
     // No ink content exists in the slice; reaching here is a content bug.
@@ -154,13 +157,22 @@ const realizeInline = (
     .filter((block) => block.when === undefined || evaluate(block.when, state, derived))
     .map((block) =>
       block.text.startsWith(DYNAMIC_PREFIX)
-        ? resolveDynamicLine(block.text, state, derived)
+        ? resolveDynamicLine(block.text, state, derived, dialogueOverrides)
         : block.text,
     );
 };
 
 /** Assemble the playable Night-1 slice. */
-export const buildContent = (): StoryContent => {
+export const buildContent = (dialogueOverrides: Readonly<Record<string, string>> = {}): StoryContent => {
+  for (const [id, replacement] of Object.entries(dialogueOverrides)) {
+    const original = ALL_RULES.find(rule => rule.id === id);
+    if (!original) throw new Error(`Unknown dialogue override: ${id}`);
+    if (!replacement.trim()) throw new Error(`Empty dialogue override: ${id}`);
+    const tokens = (text: string) => text.match(/{[^{}]+}/g)?.sort() ?? [];
+    if (JSON.stringify(tokens(original.text)) !== JSON.stringify(tokens(replacement))) {
+      throw new Error(`Dialogue placeholders changed: ${id}`);
+    }
+  }
   const derived: DerivedResolvers = {
     ...makeResolvers(),
     witness: (state) => state.stats.flesh + state.stats.name,
@@ -169,7 +181,7 @@ export const buildContent = (): StoryContent => {
   return {
     scenes,
     derived,
-    realizeProse: (scene, state) => realizeInline(scene, state, derived),
+    realizeProse: (scene, state) => realizeInline(scene, state, derived, dialogueOverrides),
     postDay: (state) => propagateGossip(state, GOSSIP_EDGES),
   };
 };
